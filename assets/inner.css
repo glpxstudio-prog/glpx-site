@@ -98,6 +98,9 @@
 /* About / feature blocks inside sections */
 .inner .about .print, .inner .section .print { background: #fff; padding: 8px 8px 40px; box-shadow: 0 24px 50px -18px rgba(0,0,0,.45); }
 .inner .about .print::before, .inner .section .print::before { display: none; }
+.inner .split .print { justify-self: start; max-width: 340px; margin-top: 14px; transform: rotate(-2deg); }
+.inner .split .print img { aspect-ratio: 2 / 3; }
+@media (max-width: 760px) { .inner .split .print { justify-self: center; max-width: 300px; } }
 
 /* Contact card on the night hero */
 .inner .contact-card { border-top-color: var(--bone); }
