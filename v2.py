@@ -153,7 +153,7 @@ body = f'''  <section class="hero hero--photo v2-trio-hero v2-dark-hero">
 
   <section class="v2-about">
     <div class="wrap">
-      <div class="prt"><img src="assets/img/gerson.jpg" alt="Gerson Lopez holding a camera on his shoulder, smiling"></div>
+      <div class="prt"><img src="assets/img/gerson-portrait.jpg" alt="Gerson Lopez in a black suit and white shirt, holding a camera with a telephoto lens"></div>
       <div class="v2-about-copy">
         <p class="kicker" style="color:#FFF1EA">Behind the camera</p>
         <h2 class="tall">Hi, I'm (Gerson).</h2>
