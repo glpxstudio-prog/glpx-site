@@ -12,6 +12,8 @@ SRC = ROOT / "_blog_src"
 
 # Newest first, same order as the old blog index
 POSTS = [
+    "conference-photography-orlando",
+    "fotografia-conferencias-orlando",
     "linkedin-headshots-orlando",
     "foto-perfil-linkedin",
     "team-headshots-orlando-how-it-works",
@@ -44,6 +46,8 @@ POSTS = [
     "15-creative-poses-to-enhance-your-model-photography-portfolio",
 ]
 TOPIC = {  # where each post should send readers next
+    "conference-photography-orlando": ("Corporate event", "corporate-event-photography-orlando.html"),
+    "fotografia-conferencias-orlando": ("Corporate event", "corporate-event-photography-orlando.html"),
     "linkedin-headshots-orlando": ('Headshots', 'headshots.html'),
     "foto-perfil-linkedin": ('Headshots', 'headshots.html'),
     "fotos-corporativas-equipo-orlando": ('Team headshots', 'corporate-headshots-orlando.html'),
@@ -77,6 +81,7 @@ TOPIC = {  # where each post should send readers next
 }
 # Spanish posts and their English pair (hreflang). Spanish pages get lang="es" and Spanish page chrome.
 ES = {
+    "fotografia-conferencias-orlando": "conference-photography-orlando",
     "fotos-corporativas-equipo-orlando": "team-headshots-orlando-how-it-works",
     "foto-perfil-linkedin": "linkedin-headshots-orlando",
     "fotos-para-realtors-orlando": "realtor-headshots-branding-orlando",
@@ -289,7 +294,7 @@ REDIRECTS = {
 PIXPA_POSTS = [s for s in POSTS if s not in {
     "realtor-headshots-branding-orlando", "team-headshots-orlando-how-it-works",
     "album-cover-photography-orlando", "social-video-orlando-brands",
-    "how-often-update-brand-photos", "linkedin-headshots-orlando", "foto-perfil-linkedin", "fotos-corporativas-equipo-orlando", "fotos-para-realtors-orlando", "music-release-content-plan", "contenido-lanzamiento-musical", "sesion-estudio-o-exteriores", "product-photography-small-business-orlando", "holiday-party-photography-orlando", "prepare-for-branding-photoshoot", "branding-photography-cost-orlando"}]
+    "how-often-update-brand-photos", "linkedin-headshots-orlando", "foto-perfil-linkedin", "fotos-corporativas-equipo-orlando", "fotos-para-realtors-orlando", "music-release-content-plan", "contenido-lanzamiento-musical", "sesion-estudio-o-exteriores", "product-photography-small-business-orlando", "holiday-party-photography-orlando", "prepare-for-branding-photoshoot", "branding-photography-cost-orlando", "conference-photography-orlando", "fotografia-conferencias-orlando"}]
 for s in PIXPA_POSTS:
     REDIRECTS[f"blog-post-comments/{s}"] = f"blog/{s}/"
 for old, new in REDIRECTS.items():
