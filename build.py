@@ -510,7 +510,7 @@ about = f'''  <section class="page-hero page-hero--cream">
         <p class="eyebrow">The short version</p>
         <h2>Eight years of putting people at ease in front of a lens.</h2>
         <figure class="print">
-          <img src="assets/img/gerson-profile.jpg" alt="Black and white profile portrait of Gerson Lopez holding his camera">
+          <img loading="lazy" decoding="async" src="assets/img/gerson-profile.jpg" alt="Black and white profile portrait of Gerson Lopez holding his camera">
         </figure>
       </div>
       <div>
