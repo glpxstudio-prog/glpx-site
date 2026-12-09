@@ -173,6 +173,21 @@ EXTRA.update({
 # which is why they read ~60% alike. Add an entry here when a page has to stand
 # on its own in search.
 DEEP = {
+    ("downtown-orlando", "headshots"): dict(
+        h2="How on site office headshots work downtown.",
+        paras=[
+            "Most downtown headshots are not one person. They are a firm, a floor or a team that needs every bio on the website to match. So instead of sending everyone across town, I bring the backdrop and lights to your office and set up in a conference room or an empty corner.",
+            "Each person gets a few minutes in front of the camera with coaching, then goes back to work. The light and backdrop stay locked for the whole day, so a partner shot at 9 and an associate shot at 4 look like they came from the same session. New hires can match the set months later.",
+            "If you are booking for yourself and want a studio portrait instead, see <a href=\"headshots.html\">Orlando headshots</a>. Studio sessions take place in a rented studio in Orlando, a short drive from downtown.",
+        ],
+        list_label="What the day looks like",
+        items=[
+            ("Setup", "About 30 minutes in a conference room or open office corner. Needs a wall and a power outlet."),
+            ("Per person", "A few minutes each, on a simple schedule your office manager can share."),
+            ("Consistency", "Same backdrop, light and framing for everyone, matched to your website."),
+            ("Outdoor option", "A few frames on Orange Avenue or at the Dr. Phillips Center plaza for anyone who wants the city behind them."),
+        ],
+    ),
     ("winter-park", "editorial"): dict(
         h2="What an editorial shoot in Winter Park looks like.",
         paras=[

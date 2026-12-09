@@ -209,16 +209,38 @@ NOINDEX = {("events", "thornton-park"), ("events", "lake-eola"), ("editorial", "
 CANONICAL_TO = {("headshots", "orlando"): "headshots.html",
                 ("branding", "orlando"): "branding.html"}
 
+# Pages that would otherwise compete with the main service page for the city query.
+# Search Console (Sep to Dec 2026): headshots.html sat at position 55 and
+# headshots-downtown-orlando.html at 65 for "headshots orlando", with near identical
+# titles. The Downtown page now owns a different intent (on site office and team
+# headshots downtown) and points the city query back at headshots.html.
+OVERRIDE = {
+    ("headshots", "downtown-orlando"): dict(
+        title="Office &amp; Team Headshots in Downtown Orlando",
+        h1="Office headshots in <em>Downtown Orlando.</em>",
+        lede="On site headshots for downtown law firms, finance offices and startups. I set up in your conference room, your team steps out for a few minutes each, and every bio on your website ends up matching.",
+        meta="On site office and team headshots in Downtown Orlando by GLPX Studio. Set up in your conference room, matching results for every bio. Book a free call.",
+        # Business looks only: the rotating pool would put an actor headshot on top.
+        hero="hs-01",
+        gallery=["hs-hero", "hs-14", "hs-07", "hs-green", "hs-16", "hs-12"],
+    ),
+}
+
+# Anchor text on the "see all" button of each area page, pointing at the main page.
+MAIN_ANCHOR = {"headshots": "Orlando headshots"}
+
 
 def area_page(svc_key, area, i):
     S = SERVICES[svc_key]
     a = area["name"]
+    O = OVERRIDE.get((svc_key, area["slug"]), {})
     if svc_key == "events":
         hero = S["heroes"][i % 2]
         gal = picks(S["pool"], i, 6)
     else:
         p = picks(S["pool"], i, 7)
         hero, gal = p[0], p[1:7]
+    hero, gal = O.get("hero", hero), O.get("gallery", gal)
     frames = [frame(f"{g}.jpg", f"{S['caption']} photo by GLPX Studio", S["caption"], f"{(n * 3 + 2):02d}") for n, g in enumerate(gal)]
     spots = "".join(f"<li><span>{n}</span><span>{d}</span></li>" for n, d in area["spots"])
     others = " · ".join(f'<a href="{fname(k, area)}">{SERVICES[k]["label"]} in {a}</a>' for k in ORDER if k != svc_key)
@@ -274,11 +296,11 @@ def area_page(svc_key, area, i):
     <div class="wrap">
       <div class="hero-copy">
         <p class="eyebrow">{S["eyebrow"]} · {a}, FL</p>
-        <h1>{S["h1"].format(a=a)}</h1>
-        <p class="lede">{S["lede"].format(a=a)}</p>
+        <h1>{O.get("h1") or S["h1"].format(a=a)}</h1>
+        <p class="lede">{O.get("lede") or S["lede"].format(a=a)}</p>
         <div class="hero-actions">
           <a class="btn {"btn--solid" if S["hero"] == "page-hero--red" else "btn--red"}" href="{BOOK}" target="_blank" rel="noopener">Book a free strategy call</a>
-          <a class="btn btn--ghost" href="{S["main"]}">{"See all " + S["label"] if svc_key != "events" else "Contact"}</a>
+          <a class="btn btn--ghost" href="{S["main"]}">{MAIN_ANCHOR.get(svc_key) or ("See all " + S["label"] if svc_key != "events" else "Contact")}</a>
         </div>
       </div>
       <figure class="print">
@@ -337,11 +359,11 @@ def area_page(svc_key, area, i):
     # Was built by splitting the lede on ". ", which returned the whole sentence
     # including its period when the lede held only one, so every corporate event
     # page shipped a double period into its search snippet. Hand-written now.
-    desc = S["meta"].format(a=a)
+    desc = O.get("meta") or S["meta"].format(a=a)
     assert len(desc) <= 160, f"meta description too long ({len(desc)}): {desc}"
     robots = '<meta name="robots" content="noindex, follow">\n' if (svc_key, area["slug"]) in NOINDEX else ""
     target = CANONICAL_TO.get((svc_key, area["slug"]))
-    page(fname(svc_key, area), S["title"].format(a=a) + " · GLPX Studio", desc.replace('"', "'"), body,
+    page(fname(svc_key, area), (O.get("title") or S["title"].format(a=a)) + " · GLPX Studio", desc.replace('"', "'"), body,
          robots + ld, canonical=(SITE + target) if target else None)
 
 

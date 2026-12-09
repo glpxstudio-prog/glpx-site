@@ -289,7 +289,7 @@ headshots = f'''  <section class="page-hero page-hero--ink">
     <div class="wrap">
       <div class="hero-copy">
         <p class="eyebrow">Headshot photography · Orlando, FL</p>
-        <h1>Headshots that look like you <em>on a good day.</em></h1>
+        <h1>Orlando headshots that look like you <em>on a good day.</em></h1>
         <p class="lede">Professional headshots in Orlando, FL for actors, lawyers, doctors, realtors, executives and whole teams. I coach you through every frame, so you don't need to know how to pose.</p>
         <div class="hero-actions">
           <a class="btn btn--red" href="{BOOK}" target="_blank" rel="noopener">Book your headshot</a>
@@ -396,8 +396,10 @@ headshots = f'''  <section class="page-hero page-hero--ink">
 
 {reviews_section(["ashana", "melany"], "Clients on their headshots.")}
 {closer("Retire the <em>cropped</em> vacation photo.")}'''
-page("headshots.html", "Headshot Photography in Orlando · GLPX Studio",
-     "Professional headshots in Orlando for actors, lawyers, doctors, realtors, executives and teams. Guided studio sessions with coaching and retouching.", headshots)
+# The one page that should rank for "headshots orlando" / "orlando headshots".
+# Neighborhood pages link here with that anchor and keep their own angle.
+page("headshots.html", "Headshot Photographer in Orlando, FL · GLPX Studio",
+     "Professional headshots in Orlando, FL for actors, lawyers, doctors, realtors, executives and teams. Guided studio sessions with coaching and retouching.", headshots)
 
 # ---------------------------------------------------------------- EDITORIAL
 ed_frames = [
