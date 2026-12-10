@@ -2,7 +2,7 @@
 (function () {
   var frames = Array.prototype.slice.call(document.querySelectorAll('.sheet .frame'));
   if (!frames.length) return;
-  var catNames = { 'branding.html': 'Branding', 'headshots.html': 'Headshots', 'editorial.html': 'Editorial & Music' };
+  var catNames = { 'branding': 'Branding', 'headshots': 'Headshots', 'editorial': 'Editorial & Music' };
   var lb = document.createElement('div');
   lb.className = 'lb'; lb.hidden = true;
   lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', 'Photo viewer');
