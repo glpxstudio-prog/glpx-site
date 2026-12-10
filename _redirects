@@ -1,0 +1,28 @@
+# Cloudflare Pages permanent redirects for old (WordPress-era) addresses.
+# The matching folders still hold small redirect pages as a fallback.
+# Cloudflare itself redirects every /page.html to /page, so those need no rules here.
+
+/about-us              /about            301
+/about-us/             /about            301
+/contact-us            /contact          301
+/contact-us/           /contact          301
+/thank-you-page        /contact          301
+/thank-you-page/       /contact          301
+/easter-photos         /branding         301
+/easter-photos/        /branding         301
+/fashion-editorial     /editorial        301
+/fashion-editorial/    /editorial        301
+/headshot              /headshots        301
+/headshot/             /headshots        301
+/proofing              /client-gallery   301
+/proofing/             /client-gallery   301
+/portfolio/            /portfolio        301
+/home                  /                 301
+/home/                 /                 301
+/homepage              /                 301
+/homepage/             /                 301
+/services              /                 301
+/services/             /                 301
+/newsletter            /                 301
+/newsletter/           /                 301
+/blog-post-comments/*  /blog/:splat      301
