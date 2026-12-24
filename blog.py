@@ -164,12 +164,23 @@ def write_nested(path_rel, title, desc, body, extra_head=""):
     dest.write_text(html)
 
 
+MONTHS = {m: i for i, pair in enumerate(["jan ene", "feb feb", "mar mar", "apr abr", "may may", "jun jun", "jul jul",
+                                        "aug ago", "sep sep", "oct oct", "nov nov", "dec dic"], 1) for m in pair.split()}
+
+
+def iso_date(date):
+    """'Oct 06, 2026' or '25 nov 2026' -> '2026-10-06'. Schema.org dates must be ISO 8601."""
+    month = MONTHS[re.search(r"[A-Za-z]{3}", date).group(0).lower()]
+    day, year = re.findall(r"\d+", date)
+    return f"{year}-{month:02d}-{int(day):02d}"
+
+
 def article_ld(title, date, desc, url):
     import json
     return ('<script type="application/ld+json">' + json.dumps({
         "@context": "https://schema.org", "@type": "BlogPosting", "headline": title,
-        "datePublished": date, "description": desc, "mainEntityOfPage": url,
-        "author": {"@type": "Person", "name": "Gerson Lopez"},
+        "datePublished": iso_date(date), "description": desc, "mainEntityOfPage": url,
+        "author": {"@type": "Person", "@id": SITE + "about.html#gerson", "name": "Gerson Lopez", "url": SITE + "about.html"},
         "publisher": {"@type": "Organization", "name": "GLPX Studio", "logo": {"@type": "ImageObject", "url": SITE + "assets/img/logo-black.png"}},
         "image": SITE + "assets/img/br-director.jpg",
     }, ensure_ascii=False) + "</script>\n")
@@ -280,7 +291,6 @@ REDIRECTS = {
     "about-us": "about.html",
     "contact-us": "contact.html",
     "services": "index.html",
-    "portfolio": "portfolio.html",
     "fashion-editorial": "editorial.html",
     "proofing": "client-gallery.html",
     "thank-you-page": "contact.html",

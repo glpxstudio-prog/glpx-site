@@ -33,7 +33,7 @@ svc_html = "\n".join(f'''    <div class="v2-svc">
 marq = " · ".join(["Refuse to be forgettable", "Branding", "Headshots", "Editorial", "Orlando, FL"]) + " · "
 
 body = f'''  <section class="hero hero--photo v2-trio-hero v2-dark-hero">
-    <div class="v2-dark-photo" aria-hidden="true"><img src="assets/img/br-steps.jpg" alt=""></div>
+    <div class="v2-dark-photo" aria-hidden="true"><img src="assets/img/br-steps.jpg" fetchpriority="high" alt=""></div>
     <div class="wrap">
       <div class="hero-copy">
         <p class="kicker">Branding &amp; headshot photography · Orlando, FL</p>
@@ -195,8 +195,8 @@ html = f'''<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>GLPX Studio · Orlando Branding &amp; Headshot Photography</title>
-<meta name="description" content="Branding, headshot, editorial and corporate event photography in Orlando. Custom quotes for every shoot.">
+<title>Branding &amp; Headshot Photographer in Orlando · GLPX Studio</title>
+<meta name="description" content="Orlando branding and headshot photographer Gerson Lopez. Portraits for founders, realtors, artists and teams, in English or Spanish. Book a free call.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">

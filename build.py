@@ -519,6 +519,7 @@ about = f'''  <section class="page-hero page-hero--cream">
         <p>I've been photographing people for more than eight years. That includes album covers for artists like Alex Rose and Anuel AA, as well as headshots for realtors squeezing a session into their lunch break.</p>
         <p>Most people tell me they hate having their picture taken. That's the part I enjoy. I direct the whole session, from where to stand to what to do with your hands, so you can stop thinking about the camera and just show up as yourself.</p>
         <p>I'm based in Orlando and shoot studio sessions here and on location across the city. Sessions run in English or Spanish.</p>
+        <p>In 2021 I was the featured photographer on Street Studio, a series on Adorama's YouTube channel. We walked Wynwood, Miami, asking strangers if I could take their portrait. <a href="https://www.youtube.com/watch?v=TEcvQUByRQE" target="_blank" rel="noopener">Watch the episode</a> or <a href="https://vflatworld.com/blogs/behind-the-scenes/street-studio-wynwood-miami-fl-gerson-lopez-ep-14" target="_blank" rel="noopener">read about it at V-Flat World</a>.</p>
       </div>
     </div>
   </section>

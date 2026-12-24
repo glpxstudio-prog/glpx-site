@@ -43,6 +43,17 @@ BUSINESS = {
 }
 LD = '<script type="application/ld+json">' + json.dumps(BUSINESS, ensure_ascii=False) + "</script>\n"
 
+# Press about Gerson, added to the founder on the About page only.
+PRESS = [
+    {"@type": "CreativeWork", "name": "Street Studio: Wynwood Miami, FL | Gerson Lopez | Ep 14",
+     "url": "https://www.youtube.com/watch?v=TEcvQUByRQE", "publisher": {"@type": "Organization", "name": "Adorama"}},
+    {"@type": "Article", "headline": "Street Studio: Wynwood Miami, FL | Ep 14 | Gerson Lopez", "datePublished": "2021-03-30",
+     "url": "https://vflatworld.com/blogs/behind-the-scenes/street-studio-wynwood-miami-fl-gerson-lopez-ep-14",
+     "publisher": {"@type": "Organization", "name": "V-Flat World"}},
+]
+ABOUT_LD = ('<script type="application/ld+json">' + json.dumps(
+    {**BUSINESS, "founder": {**BUSINESS["founder"], "subjectOf": PRESS}}, ensure_ascii=False) + "</script>\n")
+
 # Mobile sticky bar (phones only): Text Me + Request a Consultation.
 # Links are root-absolute so they work from blog/ and other folder pages too.
 CTA_SKIP = {"book.html", "booked.html", "404.html"}
@@ -88,7 +99,7 @@ def finish(path, url=None):
     url = url or SITE + ("" if name == "index.html" else name)
     head_add = ""
     if "ProfessionalService" not in html:
-        head_add += LD
+        head_add += ABOUT_LD if name == "about.html" else LD
     if '<div class="faq">' in html and "FAQPage" not in html:
         qa = re.findall(r"<details><summary>(.*?)</summary><p>(.*?)</p></details>", html, re.S)
         if qa:
