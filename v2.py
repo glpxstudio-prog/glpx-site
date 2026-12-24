@@ -1,5 +1,30 @@
 """Homepage concept v2 (editorial / brick + black). Writes index-v2.html."""
+import re
 import build
+
+
+# WebP copies made with: cwebp -q 80 -metadata icc -resize 640 0 name.jpg -o name-640.webp
+# The .jpg stays as the fallback and the share image.
+# name: (small width, full width, how wide the photo is drawn, phone then desktop)
+SMALL = {n: (640, w, "(max-width: 767px) 46vw, 24vw") for n, w in
+         [("hs-yamil", 934), ("ed-alexrose", 1000), ("ed-greensuit", 1000), ("ed-12", 934), ("br-lagom", 934),
+          ("ed-lily", 934), ("br-bw-man", 934), ("br-pinkcoat", 934)]}
+SMALL["hs-17"] = SMALL["br-steps"] = (900, 1400, "(max-width: 767px) 86vw, 45vw")  # landscape photos cropped into a tall frame
+
+
+def small_photos(html):
+    def add(m):
+        n = m.group(1)
+        if n not in SMALL:
+            return m.group(0)
+        a, b, sizes = SMALL[n]
+        return f'{m.group(0)} srcset="assets/img/{n}-{a}.webp {a}w, assets/img/{n}-{b}.webp {b}w" sizes="{sizes}"'
+    # The hero (br-steps, loaded first) is drawn much wider than the same photo in the work grid.
+    html = html.replace('<img src="assets/img/br-steps.jpg" fetchpriority="high"',
+                        '<img src="assets/img/br-steps.jpg" srcset="assets/img/br-steps-900.webp 900w, assets/img/br-steps-1400.webp 1400w" '
+                        'sizes="(max-width: 767px) 115vw, 100vw" fetchpriority="high"')
+    return re.sub(r'src="assets/img/([\w-]+)\.jpg"(?! srcset)', add, html)
+
 from build import header, FOOTER, BOOK, ROOT, faq
 
 FONTS = ("https://fonts.googleapis.com/css2?family=Libre+Caslon+Condensed:ital,wght@0,400;0,700;1,400"
@@ -216,6 +241,7 @@ html = f'''<!doctype html>
 </body>
 </html>
 '''
+html = small_photos(html)
 (ROOT / "index.html").write_text(html)
 (ROOT / "index-v2.html").write_text(html)
 print("v2 built")
