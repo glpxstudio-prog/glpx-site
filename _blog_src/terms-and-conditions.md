@@ -1,7 +1,7 @@
 # TERMS & CONDITIONS
-date: January 15, 2025
+date: December 28, 2026
 
-**Last updated January 15, 2025**
+**Last updated December 28, 2026**
 
 We are glpxstudio ("Company," "we," "us," "our"), a professional photography business based in Orlando, Florida, United States.
 
@@ -195,7 +195,7 @@ Clients may request exclusion from portfolio usage by providing written notice a
 
 ### Delivery Timeline
 
-Professionally edited images will be delivered within 5-7 business days via secure online gallery. Rush delivery (24-48 hours) is available for an additional $200 fee.
+Professionally edited images will be delivered within 2 to 3 weeks via secure online gallery. Rush delivery (24-48 hours) is available for an additional $200 fee.
 
 ### Image Editing
 
