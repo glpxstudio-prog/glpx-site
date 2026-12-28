@@ -428,6 +428,7 @@ page("404.html", "Page not found · GLPX Studio", "This page moved or doesn't ex
 
 import book  # Book a Call page + thank-you page
 import services2  # commercial + corporate/team headshot pages
+import attorney  # attorney headshots page (after services2, before finish)
 import finish  # structured data, social previews, lazy images
 import blog  # journal posts, legal pages, redirects from old Pixpa addresses
 import model  # model casting page at /model-casting/ (after blog, so the sitemap order matches)
