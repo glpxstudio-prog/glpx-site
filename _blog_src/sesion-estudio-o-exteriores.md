@@ -13,7 +13,7 @@ Así se toma la decisión.
 | Clima | No importa | Calor, lluvia y viento afectan la sesión |
 | Fondo | Limpio, de color, con sets | La ciudad, la naturaleza o tu negocio |
 | Consistencia | Muy alta, ideal para equipos | Variable |
-| Costo extra | Alquiler del estudio, cobrado aparte | Posible permiso y cargo de viaje |
+| Costo extra | Ninguno, el alquiler del estudio está incluido | Posible permiso y cargo de viaje |
 | Mejor para | Headshots, portadas, producto, fotos de equipo | Estilo de vida, branding, realtors, contenido |
 
 ## ¿Cuándo conviene el estudio?
@@ -23,7 +23,7 @@ Así se toma la decisión.
 - **Producto**, donde necesitas fondos limpios y colores exactos.
 - **Cuando no puedes mover la fecha**, porque la lluvia no cancela nada.
 
-En GLPX Studio trabajamos en estudios profesionales alquilados en Orlando, elegidos según lo que pide cada sesión: ciclorama blanco, fondos de color, luz natural o sets. El alquiler del estudio se cobra aparte del paquete de fotos, así sabes exactamente qué estás pagando.
+En GLPX Studio trabajamos en estudios profesionales alquilados en Orlando, elegidos según lo que pide cada sesión: ciclorama blanco, fondos de color, luz natural o sets. El alquiler del estudio está incluido en tu paquete de fotos, así que no recibes una factura aparte por el estudio.
 
 ## ¿Cuándo conviene exteriores?
 
@@ -64,9 +64,9 @@ Depende del objetivo. El estudio da control y consistencia; los exteriores dan c
 
 Puedes reprogramar sin costo o pasar a una alternativa bajo techo. También puedes reprogramar gratis una vez, por cualquier motivo, hasta 48 horas antes.
 
-### ¿Cuánto cuesta el alquiler del estudio?
+### ¿El alquiler del estudio está incluido?
 
-Depende del estudio y de las horas que necesite la sesión. Se cobra aparte del paquete de fotos y lo incluimos en tu cotización para que sepas el total antes de reservar.
+Sí. El alquiler del estudio está incluido en tu paquete de fotos. Tu cotización muestra el total, así lo sabes antes de reservar.
 
 ### ¿GLPX Studio tiene estudio propio?
 

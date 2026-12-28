@@ -62,7 +62,7 @@ Soy Gerson Lopez, tengo más de 8 años de experiencia en fotografía y video, y
 
 ### ¿Cuánto cuesta un headshot para realtor en Orlando?
 
-Cada sesión se cotiza después de una llamada de estrategia gratuita, según cuántos looks, lugares y fotos necesitas. El alquiler del estudio se cobra aparte.
+Cada sesión se cotiza después de una llamada de estrategia gratuita, según cuántos looks, lugares y fotos necesitas. El alquiler del estudio está incluido.
 
 ### ¿Pueden hacer las fotos en mi oficina o brokerage?
 

@@ -83,7 +83,7 @@ Once you know your pages, and before the design is final. Leave two to four week
 
 ### Can we shoot at my business?
 
-Yes. We can shoot at your location, in a rented studio in Orlando, or both. Studio rental is billed separately. A travel fee may apply beyond 30 miles from Orlando.
+Yes. We can shoot at your location, in a rented studio in Orlando, or both. Studio rental is included. A travel fee may apply beyond 30 miles from Orlando.
 
 ### Do you work with bilingual teams?
 

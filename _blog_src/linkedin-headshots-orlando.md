@@ -55,7 +55,7 @@ If LinkedIn plays a real role in how you land work or clients, a professional he
 3. **Selection.** You pick favorites in an online gallery.
 4. **Delivery.** You get edited images, including a LinkedIn-ready version, in about 2 to 3 weeks.
 
-Studio rental is billed separately. For pricing details, see [how much headshots cost in Orlando](blog/how-much-do-headshots-cost-orlando/).
+Studio rental is included. For pricing details, see [how much headshots cost in Orlando](blog/how-much-do-headshots-cost-orlando/).
 
 **Takeaway:** open your profile on your phone and look at your photo at thumbnail size, the way a recruiter sees it next to a comment. If you cannot recognize your face instantly, the photo is not doing its job.
 

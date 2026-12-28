@@ -22,7 +22,7 @@ Most clients start with one of two packages. Both include planning, direction on
 | Half Day | Up to 5 hours | Up to 3 set changes | Added per image | Quoted per project |
 | Full Day | Up to 10 hours | Unlimited locations, travel within 1 hour | Added per image | Quoted per project |
 
-Studio rental, hair and makeup and extra edited images are quoted as separate lines, so you only pay for what your shoot needs.
+Studio rental is included in your package. Hair and makeup and extra edited images are quoted as separate lines, so you only pay for what your shoot needs.
 
 ## What changes the price of a branding shoot?
 
@@ -30,7 +30,7 @@ Five things move a branding quote up or down.
 
 1. **Time on set.** Two hours gets you a focused set of looks. A half day lets us change outfits, setups and locations without rushing.
 2. **Number of edited images.** Each delivered image is selected, color graded and retouched. More finals means more editing time.
-3. **Location.** I shoot in professional rented studios in Orlando and on location, from a Downtown Orlando office to a Winter Park storefront. Studio rental is its own line so you can see exactly what it costs.
+3. **Location.** I shoot in professional rented studios in Orlando and on location, from a Downtown Orlando office to a Winter Park storefront. Studio rental is included in your package. A travel fee may apply beyond 30 miles from Orlando.
 4. **Creative direction.** Moodboards, shot lists and styling before the shoot are where a lot of the value lives. It is also why the photos look intentional instead of random.
 5. **Add-ons.** Hair and makeup, behind-the-scenes stills and short Reels from the same day all add to the quote, and all save you from booking a second production.
 
