@@ -12,6 +12,12 @@ SRC = ROOT / "_blog_src"
 
 # Newest first, same order as the old blog index
 POSTS = [
+    "ai-headshots-vs-photographer-orlando",
+    "headshots-con-ia-o-fotografo",
+    "how-to-look-natural-in-photos",
+    "como-salir-natural-en-las-fotos",
+    "website-photos-small-business",
+    "fotos-para-pagina-web-negocio",
     "conference-photography-orlando",
     "fotografia-conferencias-orlando",
     "linkedin-headshots-orlando",
@@ -46,6 +52,12 @@ POSTS = [
     "15-creative-poses-to-enhance-your-model-photography-portfolio",
 ]
 TOPIC = {  # where each post should send readers next
+    "ai-headshots-vs-photographer-orlando": ("Headshots", "headshots.html"),
+    "headshots-con-ia-o-fotografo": ("Headshots", "headshots.html"),
+    "how-to-look-natural-in-photos": ("Headshots", "headshots.html"),
+    "como-salir-natural-en-las-fotos": ("Headshots", "headshots.html"),
+    "website-photos-small-business": ("Commercial", "commercial-photography-orlando.html"),
+    "fotos-para-pagina-web-negocio": ("Commercial", "commercial-photography-orlando.html"),
     "conference-photography-orlando": ("Corporate event", "corporate-event-photography-orlando.html"),
     "fotografia-conferencias-orlando": ("Corporate event", "corporate-event-photography-orlando.html"),
     "linkedin-headshots-orlando": ('Headshots', 'headshots.html'),
@@ -81,6 +93,9 @@ TOPIC = {  # where each post should send readers next
 }
 # Spanish posts and their English pair (hreflang). Spanish pages get lang="es" and Spanish page chrome.
 ES = {
+    "headshots-con-ia-o-fotografo": "ai-headshots-vs-photographer-orlando",
+    "como-salir-natural-en-las-fotos": "how-to-look-natural-in-photos",
+    "fotos-para-pagina-web-negocio": "website-photos-small-business",
     "fotografia-conferencias-orlando": "conference-photography-orlando",
     "fotos-corporativas-equipo-orlando": "team-headshots-orlando-how-it-works",
     "foto-perfil-linkedin": "linkedin-headshots-orlando",
@@ -302,6 +317,7 @@ REDIRECTS = {
 # Old Pixpa comment pages for each blog post (Search Console shows these as 404).
 # Only the posts carried over from Pixpa had one, so new posts are skipped.
 PIXPA_POSTS = [s for s in POSTS if s not in {
+    "ai-headshots-vs-photographer-orlando", "headshots-con-ia-o-fotografo", "how-to-look-natural-in-photos", "como-salir-natural-en-las-fotos", "website-photos-small-business", "fotos-para-pagina-web-negocio",
     "realtor-headshots-branding-orlando", "team-headshots-orlando-how-it-works",
     "album-cover-photography-orlando", "social-video-orlando-brands",
     "how-often-update-brand-photos", "linkedin-headshots-orlando", "foto-perfil-linkedin", "fotos-corporativas-equipo-orlando", "fotos-para-realtors-orlando", "music-release-content-plan", "contenido-lanzamiento-musical", "sesion-estudio-o-exteriores", "product-photography-small-business-orlando", "holiday-party-photography-orlando", "prepare-for-branding-photoshoot", "branding-photography-cost-orlando", "conference-photography-orlando", "fotografia-conferencias-orlando"}]
