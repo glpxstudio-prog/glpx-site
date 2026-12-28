@@ -64,7 +64,7 @@ I'm Gerson Lopez, with 8+ years of photography and video experience, and I work 
 
 ### How much do realtor headshots cost in Orlando?
 
-Every session is quoted after a free strategy call, based on how many looks, locations and images you need. Studio rental is included. See [how much headshots cost in Orlando](blog/how-much-do-headshots-cost-orlando/).
+Every session is quoted after a free strategy call, based on how many looks, locations and images you need. Studio rental is billed separately for headshots and included in branding packages. See [how much headshots cost in Orlando](blog/how-much-do-headshots-cost-orlando/).
 
 ### Can you shoot at my office or brokerage?
 

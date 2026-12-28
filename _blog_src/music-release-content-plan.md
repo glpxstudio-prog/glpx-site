@@ -36,7 +36,7 @@ A practical rule: start planning content about 6 to 8 weeks before release day.
 
 Because consistency sells the era. When the cover, Reels and press photos share light, color and wardrobe, fans recognize the project instantly. You also save: one studio day, one glam team, one creative direction.
 
-GLPX Studio can cover photo and video on the same day, in half-day or full-day productions, with behind-the-scenes stills and Reels as add-ons. Studio rental is included.
+GLPX Studio can cover photo and video on the same day, in half-day or full-day productions, with behind-the-scenes stills and Reels as add-ons. Studio rental is billed separately.
 
 ## Who owns the cover?
 

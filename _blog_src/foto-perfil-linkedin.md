@@ -55,7 +55,7 @@ Si LinkedIn es parte importante de cómo consigues trabajo o clientes, un headsh
 3. **Selección.** Eliges tus favoritas en una galería en línea.
 4. **Entrega.** Recibes las fotos editadas en unas 2 a 3 semanas, incluida una versión lista para LinkedIn.
 
-El alquiler del estudio está incluido.
+El alquiler del estudio se cobra aparte.
 
 **Para llevar:** abre tu perfil en el celular y mira tu foto en tamaño miniatura, como la ve un reclutador al lado de un comentario. Si no reconoces tu cara de inmediato, la foto no está haciendo su trabajo.
 

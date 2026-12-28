@@ -13,7 +13,7 @@ Here is how to make the call.
 | Weather | Does not matter | Heat, rain and wind affect the shoot |
 | Background | Clean, colored or built sets | The city, nature or your business |
 | Consistency | Very high, great for teams | Variable |
-| Extra cost | None, studio rental is included | Possible permit and travel fee |
+| Extra cost | Studio rental, billed separately (included in branding packages) | Possible permit and travel fee |
 | Best for | Headshots, album covers, product, team photos | Lifestyle, branding, realtors, content |
 
 ## When does a studio make sense?
@@ -23,7 +23,7 @@ Here is how to make the call.
 - **Product**, where you need clean backgrounds and accurate color.
 - **Fixed dates**, because rain cancels nothing.
 
-GLPX Studio shoots at professional rented studios in Orlando, chosen for what each session needs: white cyc, color backdrops, natural light or built sets. Studio rental is included in your photo package, so there is no separate studio bill.
+GLPX Studio shoots at professional rented studios in Orlando, chosen for what each session needs: white cyc, color backdrops, natural light or built sets. Studio rental is billed separately, except in branding packages, where it is included.
 
 ## When does outdoors make sense?
 
@@ -70,7 +70,7 @@ You can reschedule free or switch to an indoor alternative. You can also resched
 
 ### Is studio rental included?
 
-Yes. Studio rental is included in your photo package. Your quote shows the total, so you know it before booking.
+It is included in branding packages. For headshots, team sessions and music shoots it is billed separately, and the amount depends on the studio and how many hours you need. Your quote shows the total, so you know it before booking.
 
 ### Does GLPX Studio have its own studio?
 

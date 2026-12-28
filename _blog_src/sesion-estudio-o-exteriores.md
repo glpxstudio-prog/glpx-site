@@ -13,7 +13,7 @@ Así se toma la decisión.
 | Clima | No importa | Calor, lluvia y viento afectan la sesión |
 | Fondo | Limpio, de color, con sets | La ciudad, la naturaleza o tu negocio |
 | Consistencia | Muy alta, ideal para equipos | Variable |
-| Costo extra | Ninguno, el alquiler del estudio está incluido | Posible permiso y cargo de viaje |
+| Costo extra | Alquiler del estudio, cobrado aparte (incluido en los paquetes de branding) | Posible permiso y cargo de viaje |
 | Mejor para | Headshots, portadas, producto, fotos de equipo | Estilo de vida, branding, realtors, contenido |
 
 ## ¿Cuándo conviene el estudio?
@@ -23,7 +23,7 @@ Así se toma la decisión.
 - **Producto**, donde necesitas fondos limpios y colores exactos.
 - **Cuando no puedes mover la fecha**, porque la lluvia no cancela nada.
 
-En GLPX Studio trabajamos en estudios profesionales alquilados en Orlando, elegidos según lo que pide cada sesión: ciclorama blanco, fondos de color, luz natural o sets. El alquiler del estudio está incluido en tu paquete de fotos, así que no recibes una factura aparte por el estudio.
+En GLPX Studio trabajamos en estudios profesionales alquilados en Orlando, elegidos según lo que pide cada sesión: ciclorama blanco, fondos de color, luz natural o sets. El alquiler del estudio se cobra aparte, excepto en los paquetes de branding, donde está incluido.
 
 ## ¿Cuándo conviene exteriores?
 
@@ -66,7 +66,7 @@ Puedes reprogramar sin costo o pasar a una alternativa bajo techo. También pued
 
 ### ¿El alquiler del estudio está incluido?
 
-Sí. El alquiler del estudio está incluido en tu paquete de fotos. Tu cotización muestra el total, así lo sabes antes de reservar.
+Está incluido en los paquetes de branding. En headshots, sesiones de equipo y música se cobra aparte, y el monto depende del estudio y de las horas que necesites. Tu cotización muestra el total, así lo sabes antes de reservar.
 
 ### ¿GLPX Studio tiene estudio propio?
 

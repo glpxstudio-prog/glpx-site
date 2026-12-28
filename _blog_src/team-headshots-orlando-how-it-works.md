@@ -16,7 +16,7 @@ A consistent headshot set tells people the company is organized, the team is rea
 Both work. The right choice depends on team size and how long people can step away from their desks.
 
 - **In your office:** best for teams of about 8 or more. We bring the backdrop, lights and everything else. Each person walks in, gets photographed and goes back to work. Nobody fights I-4 traffic.
-- **At a professional studio in Orlando:** best for small teams or a more editorial look. Studio rental is included.
+- **At a professional studio in Orlando:** best for small teams or a more editorial look. Studio rental is billed separately.
 - **Outside Orlando:** a travel fee applies beyond 30 miles from Orlando, for example in Clermont or Daytona.
 
 Not sure which fits? Read [studio or on location](blog/studio-vs-on-location-headshots-orlando/).
@@ -45,7 +45,7 @@ This is the problem almost nobody plans for. You hire someone in March and their
 
 ## How much do corporate headshots cost in Orlando?
 
-It depends on headcount, office versus studio, and how many edited images each person needs. Every team gets a custom quote after the strategy call, and a 50% deposit secures the date. Studio rental, when needed, is included in your quote. For a breakdown of what drives the price, see [how much headshots cost in Orlando](blog/how-much-do-headshots-cost-orlando/).
+It depends on headcount, office versus studio, and how many edited images each person needs. Every team gets a custom quote after the strategy call, and a 50% deposit secures the date. Studio rental, when needed, is billed separately. For a breakdown of what drives the price, see [how much headshots cost in Orlando](blog/how-much-do-headshots-cost-orlando/).
 
 ## Why GLPX Studio for corporate headshots?
 

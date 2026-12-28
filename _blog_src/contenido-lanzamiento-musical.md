@@ -36,7 +36,7 @@ Una regla práctica: empieza a planificar el contenido unas 6 a 8 semanas antes 
 
 Porque la consistencia vende la era. Cuando la portada, los Reels y las fotos de prensa comparten luz, colores y vestuario, el público reconoce el proyecto de inmediato. Además, ahorras: un solo día de estudio, un solo equipo de maquillaje y una sola dirección creativa.
 
-En GLPX Studio podemos cubrir foto y video el mismo día, en producciones de medio día o día completo, con fotos detrás de cámaras y Reels como extras. El alquiler del estudio está incluido.
+En GLPX Studio podemos cubrir foto y video el mismo día, en producciones de medio día o día completo, con fotos detrás de cámaras y Reels como extras. El alquiler del estudio se cobra aparte.
 
 ## ¿Quién es dueño de la portada?
 

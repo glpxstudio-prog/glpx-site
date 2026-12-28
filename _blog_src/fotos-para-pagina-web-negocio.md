@@ -83,7 +83,7 @@ Cuando ya sepas qué páginas vas a tener y antes de cerrar el diseño. Calcula 
 
 ### ¿La sesión puede ser en mi negocio?
 
-Sí. Puede ser en tu local, en un estudio alquilado en Orlando o en los dos. El alquiler del estudio está incluido. A más de 30 millas de Orlando puede aplicar un cargo de viaje.
+Sí. Puede ser en tu local, en un estudio alquilado en Orlando o en los dos. El alquiler del estudio está incluido en los paquetes de branding y se cobra aparte en las demás sesiones. A más de 30 millas de Orlando puede aplicar un cargo de viaje.
 
 ### ¿Trabajan con equipos bilingües?
 

@@ -16,7 +16,7 @@ Un set de headshots corporativos consistente comunica que la empresa está organ
 Las dos opciones funcionan. La decisión depende del tamaño del equipo y de cuánto tiempo puede salir la gente de su puesto.
 
 - **En tu oficina:** ideal para equipos de 8 personas en adelante. Llevamos fondo, luces y todo lo necesario. Cada persona baja, se toma su foto y vuelve a trabajar. Nadie maneja por la I-4 en hora pico.
-- **En un estudio profesional en Orlando:** ideal para equipos pequeños o cuando quieren un estilo más editorial. El alquiler del estudio está incluido.
+- **En un estudio profesional en Orlando:** ideal para equipos pequeños o cuando quieren un estilo más editorial. El alquiler del estudio se cobra aparte.
 - **Fuera de Orlando:** se aplica un cargo de viaje cuando la sesión queda a más de 30 millas de Orlando, por ejemplo en Clermont o Daytona.
 
 ## ¿Cuánto tiempo toma por persona?
@@ -43,7 +43,7 @@ Este es el problema que casi nadie planifica. Contratas a alguien en marzo y su 
 
 ## ¿Cuánto cuestan las fotos corporativas en Orlando?
 
-Depende del número de personas, de si la sesión es en tu oficina o en estudio y de cuántas fotos editadas necesita cada persona. Cada equipo recibe una cotización a la medida después de la llamada de estrategia, y un depósito del 50% reserva la fecha. El alquiler del estudio, cuando aplica, está incluido en tu cotización.
+Depende del número de personas, de si la sesión es en tu oficina o en estudio y de cuántas fotos editadas necesita cada persona. Cada equipo recibe una cotización a la medida después de la llamada de estrategia, y un depósito del 50% reserva la fecha. El alquiler del estudio, cuando aplica, se cobra aparte.
 
 ## ¿Por qué GLPX Studio para fotos corporativas?
 
